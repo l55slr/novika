@@ -12,6 +12,8 @@ You only need to install Novika once:
 npm install --global novika
 ```
 
+The npm page may show `npm i novika`. That installs Novika locally in the current project; run it there with `npx novika`. The global command above lets you run `novika` from any project without adding it as a dependency to each one.
+
 ### 2. Open the project you want to check
 
 In your terminal, go to the folder that contains the project's `package.json`:
